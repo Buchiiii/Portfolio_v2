@@ -1,0 +1,20 @@
+<header>
+    <div>
+        <h1 class="font-space text-[22px] font-bold">OM</h1>
+    </div>
+
+    <nav class="font-space text-[16px]">
+        <ul>
+            @for(li of navLinks; track li; let i = $index){
+            <li [class.nav-active]="navService.getActiveIndex() === i" (click)="navService.setActiveIndex(i)">
+                <a [href]="li.link">{{li.name}}</a>
+            </li>
+            }
+
+        </ul>
+    </nav>
+
+    <button class="h-[30px] w-[100.41px] border-[#00DCE5] font-jet font-[12px] border">
+        RESUME
+    </button>
+</header>

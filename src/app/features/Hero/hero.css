@@ -1,0 +1,49 @@
+.background {
+    background-image: url("../../../../public/assets/background.png");
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+
+.veiw-project-button:hover {
+    animation-name: animate;
+    animation-duration: 2.5s;
+    animation-iteration-count: 2.5s;
+    animation-timing-function: linear;
+}
+
+@keyframes animate {
+
+    0% {
+        border-left-color: #00FF00;
+         transform: scale(1, 1);
+    }
+
+    20% {
+        border-top-color: #00FF00;
+         transform: scale(1.1, 1.1);
+    }
+
+    50% {
+        border-right-color: #00FF00;
+    }
+
+    100% {
+        border-bottom-color: #00FF00;
+         transform: scale(1, 1);
+    }
+
+
+
+/* 
+    from {
+        border-color: #FFFFFF;
+        transform: scale(1, 1)
+    }
+
+    to {
+        border-color: #00FF00;
+        transform: scale(1.1, 1.1)
+    } */
+}

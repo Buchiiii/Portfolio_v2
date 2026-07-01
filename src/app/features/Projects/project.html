@@ -1,0 +1,33 @@
+<section id="projects" class="flex items-center flex-col pt-[100px]">
+    <div class="text-[#FFFFFF] w-[1000px]">
+        <h1 class="project-heading font-space text-[16px]">FEATUERED PROJECTS</h1>
+        <div>
+            @for (project of projects; track $index) { <div
+                class="w-[368px] h-[447.88px] border border-[#FFFFFF]/10 mt-[30px] flex flex-col items-center py-[24px]">
+                <div class="w-[318px] h-[200px] bg-[#1A1A1A]">
+
+                </div>
+                <div class="w-[318px] h-[22px] mt-[10.5px] flex gap-[10px]">
+                    @for (tech of project.technologies; track $index; let i = $index) {
+                    <span
+                        class="px-[8px] py-[4px] font-jet text-[10px] border"
+                        [style.color]="techColors[i % techColors.length].text"
+                        [style.border-color]="techColors[i % techColors.length].border"
+                        [style.background-color]="techColors[i % techColors.length].bg">
+                        {{tech}}</span>}
+
+                </div>
+                <div class="w-[318px] h-[24px]  mt-[10.5px]">
+                    <span class=" font-space text-[16px]">{{project.name}}</span>
+                </div>
+                <div class="w-[318px] h-[96px]  mt-[10.5px]">
+                    <span class="font-geist text-[14px] leading-[1.5]">{{project.description}}</span>
+                </div>
+                <div class="w-[318px] h-[24px]  mt-[10.5px]">
+                    <span class="font-jet text-[16px]"> EXPLORE</span>
+                </div>
+            </div>}
+
+        </div>
+    </div>
+</section>

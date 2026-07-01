@@ -1,0 +1,17 @@
+#projects {
+    height: 100vh;
+    background-color: #131313;
+    color: white;
+    width: 100%;
+
+}
+
+
+.project-heading::after {
+    content: "";
+    display: block;
+    width: 9%;
+    height: 2px;
+    background-color: #00DCE5;
+    margin-top: 5px;
+}
