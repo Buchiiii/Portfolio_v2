@@ -1,6 +1,6 @@
 import { Injectable, signal } from "@angular/core";
 
-interface NavLink {
+export interface NavLink {
     name: string,
     link: string,
 }
@@ -19,6 +19,10 @@ export class NavService {
 
     getActiveIndex(): number {
         return this.activeIndex();
+    }
+
+    getNavLinks(): Array<NavLink> {
+        return this.navLinks;
     }
 
 }

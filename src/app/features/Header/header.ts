@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { NavService } from '../../core/services/NavService/nav.service';
+import { NavLink, NavService } from '../../core/services/NavService/nav.service';
 
 
 
@@ -11,7 +11,13 @@ import { NavService } from '../../core/services/NavService/nav.service';
 })
 export class HeaderComponent {
 
-    constructor(protected navService: NavService) { }
+protected navLinks: Array<NavLink> = [];
+
+    constructor(protected navService: NavService) {
+        this.navLinks = this.navService.getNavLinks();
+
+    }
+
 
 
 

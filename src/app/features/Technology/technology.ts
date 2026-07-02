@@ -9,15 +9,15 @@ import { Component, signal } from '@angular/core';
 export class Technology {
 
     stack = [
-        { name: 'TYPESCRIPT', icon: "" },
-        { name: 'ANGULAR', icon: "" },
-        { name: 'NODE JS', icon: "" },
-        { name: 'NEST JS', icon: "" },
-        { name: 'REACT', icon: "" },
-        { name: 'JAVASCRIPT', icon: "" },
-        { name: 'DOCKER', icon: "" },
-        { name: 'POSTGRES', icon: "" },
-        { name: 'SQL', icon: "" },
+        { name: 'TYPESCRIPT', icon: 'assets/TS.png' },
+        { name: 'ANGULAR', icon: "assets/angular.png" },
+        { name: 'NODE JS', icon: "assets/nodejs.png" },
+        { name: 'NEST JS', icon: "assets/nestjs.png" },
+        { name: 'REACT', icon: "assets/react.jfif" },
+        { name: 'JAVASCRIPT', icon: "assets/js.jpg" },
+        { name: 'DOCKER', icon: "assets/docker.png" },
+        { name: 'POSTGRES', icon: "assets/postgres.png" },     
+        { name: 'SQL', icon: "assets/sql.png" },
 
     ]
 

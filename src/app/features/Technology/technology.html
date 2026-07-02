@@ -5,7 +5,7 @@
     <div class="w-[100%] h-[80vh] flex  items-center overflow-x-hidden gap-[48px]">
         @for (item of stack; track $index) {
         <div class="tech-card  w-[80px] h-[120px] text-center  shrink-0">
-            <div class="bg-neutral-900  h-[80px] w-[100%] mb-[16px]"></div>
+            <div class="bg-neutral-900  h-[80px] w-[100%] mb-[16px] border rounded-md"><img [src]="item.icon" /></div>
             <span>{{item.name}}</span>
         </div>
         }
